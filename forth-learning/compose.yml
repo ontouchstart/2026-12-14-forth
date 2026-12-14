@@ -1,0 +1,9 @@
+services:
+  forth-lab:
+    build: .
+    container_name: forth_learning_env
+    volumes:
+      - ./src:/app
+    stdin_open: true # Equivalent to -i
+    tty: true        # Equivalent to -t
+    working_dir: /app
