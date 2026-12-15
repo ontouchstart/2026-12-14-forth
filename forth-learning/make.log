@@ -1,0 +1,11 @@
+Available commands:
+  make build  - Build the Docker image
+  make hello  - Run Gforth hello
+  make repl   - Start the interactive Gforth REPL
+  make shell  - Open a bash shell inside the container
+  make clean  - Remove containers and images
+docker compose run --rm forth-lab bash -c 'gforth --help'
+Image Options:
+  FILE				    load FILE (with `require')
+  -e STRING, --evaluate STRING      interpret STRING (with `EVALUATE')
+Report bugs on <https://savannah.gnu.org/bugs/?func=addbug&group=gforth>
